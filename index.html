@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="bg-blue-400 h-screen flex items-center justify-center">
+    <div class="border-none bg-white w-80 sm:w-150 rounded-2xl text-center shadow-2xl p-5">
+    <h1 class="text-base sm:text-5xl font-bold">Counter App</h1>
+
+    <div class="mt-10">
+  <span id="num" class="bg-blue-700/60 px-4 py-2 w-5 h-5 rounded-full font-bold text-white">0</span>    
+    </div>
+  <!--Buttons-->
+  <div class="mt-10">
+  <button id="decreaseBtn" class="bg-red-500 rounded-md border-none px-4 sm:px-6 py-2 inline hover:bg-red-700 active:bg-red-800 ease-in-out duration-200">Decrease</button>
+  <button class="bg-green-500 rounded-md border-none px-4 sm:px-6 py-2 inline hover:bg-green-700 active:bg-green-800 ease-in-out duration-200" id="increaseBtn">Increase</button>
+  <button class="bg-red-500 rounded-md border-none px-4 sm:px-6 py-2 inline hover:bg-red-700 active:bg-red-800 ease-in-out duration-200" id="resetBtn">Reset</button>
+  </div> 
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
